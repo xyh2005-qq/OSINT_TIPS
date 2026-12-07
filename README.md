@@ -58,7 +58,7 @@
 | TINFOLEAK | Free service to obtain detailed information about a Twitter user | https://tinfoleak.com/ |
 | TWITONOMY | Powerful tools that have many search options. | https://www.twitonomy.com/ |
 | FIND TWITTER ID | Get the ID of a Twitter account... | https://www.codeofaninja.com/tools/find-twitter-id/ |
-| ALL MY TWEETS | Free service to View all the tweets of any Twitter user | https://www.allmytweets.net/connect/ |
+| SEEDELETED | Check archived and deleted public Twitter/X posts across Wayback Machine snapshots and archived Nitter/xcancel mirrors (free count & preview, paid full export) | https://seedeleted.com/ |
 | TWITTER LEAKED | Twitter Leaked Checker - ActiveTK.jp | https://www.activetk.jp/tools/twitter-leaked200 |
 | WAYBACK TWEETS | Tool that displays multiple archived tweets in #WaybackMachine to avoid opening each link manually | https://waybacktweets.streamlit.app/ |
 
